@@ -5,4 +5,4 @@ i can lead and hellp.
 
 My hard skills 
 i cnow how use pycharm and python
-i can dowland 
+i can dowland pceges
